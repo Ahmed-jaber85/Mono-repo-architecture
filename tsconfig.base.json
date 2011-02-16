@@ -1,0 +1,73 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@angular-enterprise-stack/forecast-fusion/data-access": [
+        "libs/forecast-fusion/data-access/src/index.ts"
+      ],
+      "@angular-enterprise-stack/forecast-fusion/feat-list": [
+        "libs/forecast-fusion/feat-list/src/index.ts"
+      ],
+      "@angular-enterprise-stack/forecast-fusion/feat-search": [
+        "libs/forecast-fusion/feat-search/src/index.ts"
+      ],
+      "@angular-enterprise-stack/forecast-fusion/feat-shell": [
+        "libs/forecast-fusion/feat-shell/src/index.ts"
+      ],
+      "@angular-enterprise-stack/my-portfolio/data-access": [
+        "libs/my-portfolio/data-access/src/index.ts"
+      ],
+      "@angular-enterprise-stack/my-portfolio/shell": [
+        "libs/my-portfolio/shell/src/index.ts"
+      ],
+      "@angular-enterprise-stack/my-portfolio/types": [
+        "libs/my-portfolio/types/src/index.ts"
+      ],
+      "@angular-enterprise-stack/my-portfolio/ui": [
+        "libs/my-portfolio/ui/src/index.ts"
+      ],
+      "@angular-enterprise-stack/shared/angular": [
+        "libs/shared/angular/src/index.ts"
+      ],
+      "@angular-enterprise-stack/shared/ngrx": [
+        "libs/shared/ngrx/src/index.ts"
+      ],
+      "@angular-enterprise-stack/shared/ui-design-system": [
+        "libs/shared/ui-design-system/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/data-access": [
+        "libs/user-sync-tool/data-access/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/feat-favourite": [
+        "libs/user-sync-tool/feat-favourite/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/feat-random-users": [
+        "libs/user-sync-tool/feat-random-users/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/feat-shell": [
+        "libs/user-sync-tool/feat-shell/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/types": [
+        "libs/user-sync-tool/types/src/index.ts"
+      ],
+      "@angular-enterprise-stack/user-sync-tool/ui": [
+        "libs/user-sync-tool/ui/src/index.ts"
+      ]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
